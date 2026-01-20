@@ -93,3 +93,4 @@ let someChai:BasicChaiInfo={
 
 type PublicData=Omit<Chai,"isHot">;//we don't need to give isHot arg
 
+
